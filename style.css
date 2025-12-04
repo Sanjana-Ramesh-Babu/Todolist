@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    padding: 20px;   /* space so text is not touching screen edge */
+    font-family: Arial, sans-serif;
+
+    background-image: url("Bg_image.jpeg");
+    background-size: cover;        /* fills entire screen */
+    background-position: center;   /* centers image */
+    background-repeat: no-repeat;
+}
+
+/* Make the text readable */
+h1, h2, p, a {
+    color: white;
+}
+
+
+button {
+    background-color: orange;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto; 
+    color:white;  /* CENTER the button */
+}
+
+button:hover {
+    background-color: rgb(230, 150, 0);
+}
+
+.skip {
+    color: white;
+    text-decoration: underline;
+    display: block;
+    text-align: center;      /* Center text */
+    margin-top: 10px;        /* spacing */
+}
+
